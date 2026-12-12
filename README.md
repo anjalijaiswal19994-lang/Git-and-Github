@@ -1,3 +1,4 @@
 # Git-and-Github
-Git project,
+Git project
+<br>
 Author-Anjali Jaiswal
