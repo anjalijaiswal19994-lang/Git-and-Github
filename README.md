@@ -1,4 +1,4 @@
 # Git-and-Github
 Git project
 <br>
-Author-Anjali Jaiswal
+Author-Anjali Jaiswal(learner)
